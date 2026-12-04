@@ -195,7 +195,7 @@
 }
 ```
 
-同一份数据的其他副本：GitHub https://github.com/Canlah-AI/ai-citations-sg-2026 · Hugging Face https://huggingface.co/datasets/CanlahAI/ai-citations-sg-2026 · 官网 https://canlah.ai/data/ai-citations-sg-2026/。与本数据集配套的方法书是《GEO Playbook》v1.0：https://canlah.ai/zh/playbook/（DOI 10.5281/zenodo.23005022）。
+同一份数据的其他副本：GitHub https://github.com/Canlah-AI/ai-citations-sg-2026 · Hugging Face https://huggingface.co/datasets/CanlahAI/ai-citations-sg-2026 · 官网 <https://canlah.ai/data/ai-citations-sg-2026/>。与本数据集配套的方法书是《GEO Playbook》v1.0：<https://canlah.ai/zh/playbook/>（DOI 10.5281/zenodo.23005022）。
 
 ## 10. 维护
 
